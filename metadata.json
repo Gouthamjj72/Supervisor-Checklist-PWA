@@ -1,0 +1,10 @@
+{
+  "name": "Remix SRLB Outlet Checklist",
+  "description": "Mobile-first PWA for Sreeraj Lassi Bar daily outlet opening \u0026 closing inspections, equipment audits, and real-time management tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
